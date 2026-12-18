@@ -16,6 +16,11 @@
       "title": "Mi segundo despliegue",
       "description": "otro despliegue en AWS.",
       "url": "https://github.com/anagomez/portfolio-app-2"
+    },
+    {
+      "title": "Mi tercer despliegue",
+      "description": "despliegue 3 en AWS.",
+      "url": "https://github.com/anagomez/portfolio-app-3"
     }
   ]
 }

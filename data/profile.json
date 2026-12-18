@@ -1,7 +1,7 @@
 {
-  "name": "Ana Gómez",
-  "role": "Desarrolladora backend",
-  "location": "Medellín, Colombia",
+  "name": "David Pineda",
+  "role": "Consultor DevOps",
+  "location": "Bordeaux, Francia",
   "about": "Construyo APIs y ahora también las pongo en internet.",
   "stack": ["JavaScript", "Python", "SQL", "Docker"],
   "github": "https://github.com/anagomez",
